@@ -1,0 +1,51 @@
+customer_id,first_name,last_name,email,phone,address,city,state,zip_code,country,signup_date
+CUST1000,Kristen,Ramsey,lescobar@example.org,376.533.7711,"919 Stacey Lights, East Jessicastad, RI 08094",North Jennifer,North Carolina,50437,Somalia,2025-09-05
+CUST1001,Anne,Williams,melindaespinoza@example.net,001-350-245-5143x587,"93089 Phillips Prairie Apt. 979, East Sarahshire, ND 04345",West Georgeville,Texas,13165,Liechtenstein,2024-06-02
+CUST1002,David,Wells,john89@example.org,259.642.1735,"2137 Martin Radial, Davisborough, WA 26454",Spencerland,Louisiana,78552,Russian Federation,2025-10-07
+CUST1003,Joseph,Baker,nicolejohnson@example.com,872.333.1833x273,"93544 Morgan Passage Suite 387, West Aaronmouth, WY 76882",New Jennifer,New Mexico,33551,Congo,2025-02-04
+CUST1004,Cody,Parker,alexajohnson@example.org,(315)560-5768x596,"345 Angela Wall, Kristinaland, FM 26435",Annetteberg,Missouri,06100,San Marino,2025-04-16
+CUST1005,Robyn,Alvarez,tjohnson@example.org,481.710.8545,"192 Diana Mountains Suite 098, Joeshire, WI 25314",Port Wesleyport,Texas,86499,Syrian Arab Republic,2024-10-08
+CUST1006,Sandra,Dixon,timothykennedy@example.org,333-378-9541,"474 Contreras Lock, East Markbury, HI 91312",Port Richard,Kentucky,57761,Solomon Islands,2025-10-18
+CUST1007,Alexis,Williams,iboyd@example.net,(880)990-1712,"4326 Sean Pass Apt. 496, Lake Jennifer, IL 70258",West Tracey,Virginia,90490,Croatia,2026-02-04
+CUST1008,Douglas,Holloway,yvonnesimpson@example.com,001-632-599-4871x394,"57603 Jones Manors, West Brooke, GU 05372",New Suzannemouth,Wyoming,53419,Togo,2024-07-23
+CUST1009,Gary,Spencer,alexcannon@example.net,(645)238-2154,"1569 Eric Dam, West Tiffany, AS 65625",South Chad,Minnesota,52329,Monaco,2024-11-02
+CUST1010,Michael,Smith,pam22@example.net,747-621-9498,"76306 Bright Valleys Suite 963, Port Rachel, AR 18512",Port Abigailshire,Wisconsin,92539,French Southern Territories,2024-12-25
+CUST1011,Julia,Cook,zacharysmith@example.net,487.559.7379x351,"130 Garcia Ferry Apt. 068, Elizabethfort, WY 33699",Allenstad,Utah,93340,Cambodia,2025-07-29
+CUST1012,Angela,Mcfarland,thomasashley@example.net,6742596138,"1295 Gabriel Drive, Waltersburgh, NY 55286",Pittmanton,Michigan,42998,Greenland,2025-02-21
+CUST1013,Kelsey,Brown,martineznicole@example.org,001-638-443-1774x50229,"8838 Stanley Stream, Kelleychester, ID 47466",Lake Dana,Hawaii,25733,Palau,2025-11-20
+CUST1014,Regina,Hernandez,shafferbrian@example.org,687-989-2613x02369,"8950 Edward Junction Suite 937, Kevinchester, SC 07290",Kevinhaven,Kansas,17765,Nicaragua,2024-11-07
+CUST1015,Brittany,Howell,danielroberts@example.net,974-479-8692,"0026 Wilson Harbor, South Ronniebury, WI 03420",East Richard,Alabama,06599,Northern Mariana Islands,2025-07-24
+CUST1016,Sarah,Smith,zcarroll@example.com,821.338.7166,"371 Kristen Cliff, Port Antonio, OR 01354",Hughesview,Alabama,51987,Honduras,2025-05-25
+CUST1017,Claudia,Stevens,chambersjustin@example.com,(970)755-5009,"867 Austin Pines Apt. 872, Laurieberg, NC 02664",Washingtontown,Montana,31226,Samoa,2025-09-23
+CUST1018,Shelia,Griffin,michaelpowell@example.net,216-554-0461x01070,"54030 Williams Dale, New Louisborough, IA 26195",North Joshuamouth,Iowa,13814,Egypt,2024-09-10
+CUST1019,Jeffrey,Beard,tiffanybradshaw@example.net,624-902-2627x804,"20031 Michael Via Apt. 942, North David, VA 20405",West Michael,Wyoming,66108,Bosnia and Herzegovina,2025-08-12
+CUST1020,Sarah,Gallegos,tpalmer@example.com,403-798-7338x09028,"USNV Proctor, FPO AA 10517",Andrewfort,Utah,73370,Tajikistan,2026-01-28
+CUST1021,Melissa,Ross,bennettamy@example.net,6665251039,"40264 David Land, Sheilamouth, MI 19024",Erikahaven,Arkansas,69031,Austria,2025-08-07
+CUST1022,Karen,Leon,josephrollins@example.net,596.341.4193,"052 Hill Creek, Brownchester, MD 64054",Norrisshire,Washington,05392,Lao People's Democratic Republic,2024-05-07
+CUST1023,Brandon,Stewart,robertasoto@example.org,(311)851-2353x353,"73876 Steven Trail, Armstrongbury, NV 55295",Collinsport,Delaware,90139,Sweden,2026-03-09
+CUST1024,William,Cannon,vwilson@example.org,8204792449,"9761 Howard Forges Suite 253, Lewisberg, OR 84596",Stephaniebury,California,38987,Bangladesh,2026-03-11
+CUST1025,Rachel,Cross,beverly53@example.net,736-887-4317,"55280 Mckenzie Tunnel Suite 919, Michellefurt, NE 51544",Lake Marychester,Wisconsin,15011,Seychelles,2025-07-18
+CUST1026,James,Small,hdouglas@example.net,6573917391,"93008 Sandy Harbor Suite 660, South Robertburgh, PR 62888",Olsenview,Utah,74967,Djibouti,2026-03-21
+CUST1027,John,Cooper,othornton@example.net,(249)941-5639,"24649 Amanda Ports, Townsendmouth, CO 57290",East Kristin,Louisiana,94074,Burkina Faso,2026-01-11
+CUST1028,Steven,Collins,johnsoncody@example.net,+1-288-782-5289x847,"9268 Levy Camp Suite 002, Kleinland, GA 61082",North Brian,Vermont,90788,Russian Federation,2025-09-25
+CUST1029,Michelle,Watson,karenbarber@example.org,+1-263-636-5132x34652,"643 Kristi Lake Apt. 115, Michaelmouth, TN 25849",Rodriguezborough,Colorado,24641,Nauru,2025-12-16
+CUST1030,Jessica,Holmes,ryancortez@example.com,001-293-287-6800x7996,"0798 Jacob Street Apt. 249, Port Ricardo, DC 12519",Maryborough,North Dakota,61434,Albania,2025-11-30
+CUST1031,Angela,Gutierrez,nrandall@example.org,713-417-0274,"4264 Vincent Squares Suite 254, Jasonburgh, MN 89944",South Williambury,Kansas,17762,Jamaica,2025-10-19
+CUST1032,Catherine,Humphrey,bennettjuan@example.org,001-953-790-0675x6674,"9620 Patricia Place Apt. 796, Sandersstad, AZ 85697",Port Yvette,Alaska,68262,Cook Islands,2024-07-22
+CUST1033,Kimberly,Pearson,robertojohnson@example.com,294-971-0615x5706,"83057 Jenkins Centers, Ortizshire, NM 62193",Ashleyhaven,Maryland,61597,Pitcairn Islands,2025-07-21
+CUST1034,Amber,Crosby,tonimclaughlin@example.org,6837274739,"77030 Kristen Wall, East Jasonland, TN 60866",Jimenezmouth,Kentucky,90727,Vietnam,2025-10-11
+CUST1035,Kimberly,Colon,warrendawn@example.org,214.981.2130x50920,"594 Henderson Locks, New Debbieport, MA 74748",Brownview,New Mexico,65977,Ireland,2024-12-02
+CUST1036,David,Yang,cannonanthony@example.org,(950)561-3082x762,"97638 Joshua Path Suite 357, North Dylan, NY 98619",Lopezchester,Mississippi,17630,Guinea,2024-12-06
+CUST1037,Katherine,Cox,ryanjohnson@example.org,668-743-7348,"547 Scott Passage, Johnsonshire, OR 31873",Lake Jesseborough,Massachusetts,94258,Uzbekistan,2025-01-24
+CUST1038,Ann,Harris,justinjackson@example.com,+1-953-764-5730x0097,"9324 Noble Heights Apt. 694, Jenniferberg, SC 82457",Lake Travis,Illinois,29381,Lesotho,2026-02-25
+CUST1039,Trevor,Macdonald,julie01@example.com,827-532-1046x4826,"84176 Cameron Pine, East Michael, PA 06403",Jennamouth,Alaska,54314,Saint Helena,2024-05-22
+CUST1040,Laura,Howard,kyle24@example.net,730.562.0974x36647,"67978 Martin Trail Suite 210, Port Pamelaborough, GU 02411",New Mirandabury,Arkansas,45832,Hong Kong,2025-12-07
+CUST1041,Brenda,Kirby,bmills@example.org,(765)575-7972x30949,"393 Crawford Loop, Port Anthony, WV 54687",Lisaland,Minnesota,55911,Belarus,2025-05-06
+CUST1042,Diane,Jones,vcooper@example.com,854.889.8661,"3696 Gregory Wall, Reillyton, NE 95328",Robertborough,Mississippi,22000,Isle of Man,2026-03-10
+CUST1043,Jeffrey,Ramirez,yburke@example.org,+1-221-245-7862x1142,"7447 Johnson Path, Jamesmouth, MO 18356",Bishopton,New Hampshire,90659,Ghana,2025-10-30
+CUST1044,John,Clay,mfarrell@example.org,899-942-0250x4263,"19533 Patrick Ranch Apt. 480, Atkinsonton, IL 79593",Riveraville,Nevada,93887,Oman,2026-03-05
+CUST1045,Lee,Mills,lkelly@example.net,563.858.8787x5089,"2509 Thomas Radial, Hallfurt, MN 00644",West Calebberg,Kansas,83553,Saint Vincent and the Grenadines,2025-07-28
+CUST1046,Howard,May,ashleybennett@example.org,563-236-4208x0874,"749 Catherine Lane, Williamsontown, IL 01302",East Crystal,Kentucky,83300,Zimbabwe,2026-01-07
+CUST1047,Alexis,Sellers,uortiz@example.org,001-772-447-7509x2329,"19910 Gutierrez Drive Apt. 083, Port Cristina, KS 01766",West Elizabeth,Utah,96758,Saint Lucia,2024-10-27
+CUST1048,Christine,Ortiz,ohammond@example.org,304-779-4430,"6011 Davis Streets Suite 405, Port Annberg, AS 50103",Traceyborough,Montana,28177,Bolivia,2024-12-24
+CUST1049,Patrick,Duncan,stanleyfisher@example.net,(546)875-9324x7646,"55138 Miranda Island, West Wayne, NE 37052",East Tiffany,Ohio,66902,Costa Rica,2025-05-21
